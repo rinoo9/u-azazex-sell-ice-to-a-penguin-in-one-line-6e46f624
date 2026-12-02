@@ -3,7 +3,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const LINE =
-  "Your iceberg is free, generic, and frankly embarrassing — upgrade to small-batch, hand-chipped glacier ice, the only cubes on the continent with a waiting list and a certificate of chill.";
+  "Every penguin on this continent chews the same free iceberg — be the first with small-batch, hand-chipped glacier ice, the only cubes with a waiting list, a certificate of chill, and a crunch.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", LINE, "utf8");
